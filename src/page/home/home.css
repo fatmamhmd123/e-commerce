@@ -1,0 +1,75 @@
+
+
+.hero{
+    position: relative;
+    margin-bottom: 80px;
+    padding-top: 20px;
+}
+.swiper-slide .content{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 5%;
+}
+.swiper-slide .content h4{
+    text-transform: uppercase;
+    font-size: clamp(10px, 1vw, 16px);
+    font-style: italic;
+    font-weight: normal;
+    margin-bottom: .4vw;
+}
+.swiper-slide .content h3{
+    font-size: clamp(18px, 3vw, 44px);
+    text-transform: capitalize;
+    margin-bottom: 30px;
+    color: var(--main_color);
+    font-weight: bolder;
+    line-height: 1.1;
+}
+.swiper-slide .content p{
+    font-size: clamp(11px, 1.1vw, 16px);
+    margin-top: 2.5vh;
+    margin-bottom: 2.5vh;
+}
+
+
+
+/* ========== Responsive ========== */
+
+/* تابلت */
+@media (max-width: 768px){
+    .hero{
+        margin-bottom: 50px;
+        padding-top: 10px;
+    }
+    .swiper-slide .content{
+        max-width: 60%;
+    }
+    .swiper-slide .content h3{
+        margin-bottom: 15px;
+    }
+    .swiper-slide .content h4{
+        margin-bottom: 4px;
+    }
+}
+
+/* موبايل */
+@media (max-width: 480px){
+    .hero{
+        margin-bottom: 35px;
+    }
+    .swiper-slide .content{
+        max-width: 65%;
+    }
+    .swiper-slide .content h3{
+        margin-bottom: 8px;
+    }
+    .swiper-slide .content p{
+        margin-top: 4px;
+        margin-bottom: 8px;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+}
